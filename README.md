@@ -31,7 +31,7 @@
 
 **⚙ Tools & Platforms**
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,vite,figma,git,github,linux" />
+  <img src="https://skillicons.dev/icons?i=vscode,vite,figma,git,github,kali" />
 </p>
 
 ---
@@ -39,8 +39,8 @@
 ### 📊 GitHub Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=lynnry&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lynnry&layout=compact&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=lynnry&show_icons=true&theme=tokyonight" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=lynnry&layout=compact&theme=tokyonight" height="165" />
 </p>
 
 ---
